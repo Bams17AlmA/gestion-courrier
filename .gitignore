@@ -1,0 +1,20 @@
+# System
+.DS_Store
+Thumbs.db
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Local environment files
+.env
+.env.*
+
+# OS generated
+*.tmp
+*.swp
+
+# PHP / XAMPP local cache
+php_errors.log
+xdebug.log
